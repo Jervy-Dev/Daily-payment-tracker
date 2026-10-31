@@ -17,7 +17,7 @@ const now = document.getElementById("today");
 
 const startdate = new Date(2026,6,20) //------
 const currentdate = new Date(year, month -1, day);
-const jcurpsd = new Date(2026,9,21);
+const jcurpsd = new Date(2026,9,31);
 const bcurpsd = new Date(2026,9,14);
 
 const jformattedDate = jcurpsd.toLocaleDateString("en-PH");
